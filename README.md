@@ -5,10 +5,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/BSc%20IT-FY%20STUDENT-B03052?style=flat-square&labelColor=0B111A" alt="FY BSc IT Student" />
   <img src="https://img.shields.io/badge/LOCATION-BHIWANDI%2C%20IN-1E2D3D?style=flat-square&labelColor=0B111A" alt="Bhiwandi, India" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-22C55E?style=flat-square&labelColor=0B111A" alt="Status: Building" />
   <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATIONS-00D4FF?style=flat-square&labelColor=0B111A" alt="Open to Collaborations" />
 </p>
 
-First-year **BSc IT** student building practical software from scratch — focused on Python backends, sharp dark-UI web interfaces, and local-first AI automation. Most of my learning happens by shipping real projects rather than sitting in tutorials.
+First-year **BSc IT** student building practical software from the ground up — focused on **Python backends**, **clean dark-UI web apps**, and **local-first AI automation**. Fresh hub, real projects shipping from here.
 
 <p align="center">
   <img src="./assets/hud-divider.svg" alt="" width="100%" />
@@ -16,11 +17,11 @@ First-year **BSc IT** student building practical software from scratch — focus
 
 ### `// CURRENTLY BUILDING`
 
-| Project | What it is | Stack | Status |
+| Project | Summary | Core Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **NEXORA** | Academic communication & coordination platform for students, CRs, and faculty (attendance, announcements, daily reports, workspaces) | `Python` · `Flask` · `SQLite` · `SQLAlchemy` | `IN DEVELOPMENT` |
-| **A.U.R.A.** | Long-term local-first personal AI assistant concept focused on safe task execution, strict permissions, and automation | `Python` · `Automation` · `AI Systems` | `R&D` |
-| **Personal Portfolio** | Dark minimal personal portfolio showcasing projects, skills, and experiments | `HTML` · `CSS` · `JavaScript` | `REBUILDING` |
+| **NEXORA** | Academic communication & coordination platform for students, CRs, and faculty — attendance, announcements, daily reports, and class workspaces | `Python` · `Flask` · `SQLite` · `SQLAlchemy` | `IN DEVELOPMENT` |
+| **A.U.R.A.** | Local-first personal AI assistant architecture built around safe task execution, strict permission gates, and automation | `Python` · `Automation` · `AI Systems` | `R&D` |
+| **Portfolio v2** | Minimal dark-HUD personal site and project showcase *(rebuilding from scratch)* | `HTML` · `CSS` · `JavaScript` | `REBUILDING` |
 
 <p align="center">
   <img src="./assets/hud-divider.svg" alt="" width="100%" />
@@ -36,7 +37,7 @@ First-year **BSc IT** student building practical software from scratch — focus
 ![CSS3](https://img.shields.io/badge/CSS3-0B111A?style=flat-square&logo=css&logoColor=00D4FF)
 ![SQL](https://img.shields.io/badge/SQL-0B111A?style=flat-square&logo=sqlite&logoColor=7FDDF5)
 
-**Backend & Web**
+**Backend & Testing**
 
 ![Flask](https://img.shields.io/badge/Flask-0B111A?style=flat-square&logo=flask&logoColor=CBD5E1)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0B111A?style=flat-square&logo=python&logoColor=E57A96)
@@ -54,11 +55,23 @@ First-year **BSc IT** student building practical software from scratch — focus
   <img src="./assets/hud-divider.svg" alt="" width="100%" />
 </p>
 
-### `// ACTIVE FOCUS`
+### `// ROADMAP`
 
-- **Foundations:** Going deep on JavaScript, Python architecture, and relational databases (SQL / SQLite / MySQL).
-- **Shipping:** Taking **NEXORA** from prototype to a clean, usable multi-class platform with solid auth and tests.
-- **Next Up:** React Native and scalable backend/API design.
+```yaml
+now:
+  - Deepening JavaScript, Python architecture & SQL fundamentals
+  - Shipping clean v1 releases of NEXORA and Portfolio v2
+
+next:
+  - React Native mobile builds & production API design
+  - Publishing MIT-licensed open-source tools & CLI utilities
+```
+
+### `// PRINCIPLES`
+
+- **Build to learn:** Ship small, tested software instead of hoarding unfinished tutorials.
+- **Clarity over clutter:** Fast, readable interfaces and simple architecture that scales.
+- **Safety first:** Especially in AI & automation — explicit boundaries, zero reckless defaults.
 
 <p align="center">
   <img src="./assets/footer.svg" alt="afrozbuilds — Ideas into reality" width="100%" />
