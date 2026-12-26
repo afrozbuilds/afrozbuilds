@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Footer telemetry bar">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070A0F"/>
+      <stop offset="50%" stop-color="#0B111A"/>
+      <stop offset="100%" stop-color="#140B12"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="64" rx="10" fill="url(#footBg)" stroke="#1E2D3D" stroke-width="1"/>
+  <text x="36" y="36" class="mono" font-size="12" fill="#788DA3" letter-spacing="1.6">GAMEX07 // <tspan fill="#00D4FF">IDEAS INTO REALITY</tspan></text>
+  <text x="1164" y="36" text-anchor="end" class="mono" font-size="12" fill="#788DA3" letter-spacing="1.4">BUILD · LEARN · <tspan fill="#E57A96">SHIP</tspan></text>
+</svg>

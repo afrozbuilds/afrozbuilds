@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Afroz Ansari - Gamex07 HUD Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A0F"/>
+      <stop offset="55%" stop-color="#0B111A"/>
+      <stop offset="100%" stop-color="#140B12"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#00D4FF" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#B03052" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#B03052" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="burgundyGlow" cx="88%" cy="78%" r="42%">
+      <stop offset="0%" stop-color="#B03052" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#B03052" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2B3A" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Space Grotesk', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-180px); opacity: 0; }
+        20% { opacity: 0.7; }
+        80% { opacity: 0.7; }
+        100% { transform: translateX(1200px); opacity: 0; }
+      }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .sweep { animation: sweep 5.5s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Base container -->
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="url(#cyanGlow)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="14" fill="url(#burgundyGlow)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="13" fill="none" stroke="#1E2D3D" stroke-width="1.2"/>
+
+  <!-- Corner HUD brackets -->
+  <path d="M 22 48 L 22 22 L 48 22" fill="none" stroke="#00D4FF" stroke-width="2" stroke-opacity="0.85"/>
+  <path d="M 1152 22 L 1178 22 L 1178 48" fill="none" stroke="#B03052" stroke-width="2" stroke-opacity="0.85"/>
+  <path d="M 22 232 L 22 258 L 48 258" fill="none" stroke="#00D4FF" stroke-width="2" stroke-opacity="0.45"/>
+  <path d="M 1152 258 L 1178 258 L 1178 232" fill="none" stroke="#B03052" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Decorative subtle radar rings on right -->
+  <g transform="translate(1015, 140)" opacity="0.28">
+    <circle r="108" fill="none" stroke="#00D4FF" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle r="76" fill="none" stroke="#B03052" stroke-width="1" stroke-dasharray="18 10"/>
+    <circle r="44" fill="none" stroke="#00D4FF" stroke-width="0.9"/>
+    <line x1="-120" y1="0" x2="120" y2="0" stroke="#2B3F54" stroke-width="0.8"/>
+    <line x1="0" y1="-120" x2="0" y2="120" stroke="#2B3F54" stroke-width="0.8"/>
+    <circle r="4" fill="#00D4FF" filter="url(#softGlow)"/>
+    <circle cx="53" cy="-54" r="3" fill="#B03052"/>
+  </g>
+
+  <!-- Top telemetry bar -->
+  <g transform="translate(64, 52)">
+    <circle class="pulse" cx="6" cy="0" r="4.5" fill="#00D4FF" filter="url(#softGlow)"/>
+    <text x="20" y="4" class="mono" font-size="13" fill="#7FDDF5" letter-spacing="2.2">SYS.ONLINE // GAMEX07</text>
+  </g>
+
+  <!-- Status pill -->
+  <g transform="translate(960, 38)">
+    <rect x="0" y="0" width="176" height="28" rx="14" fill="#0D1622" stroke="#1E3A4C" stroke-width="1"/>
+    <circle class="pulse" cx="18" cy="14" r="3.5" fill="#22C55E"/>
+    <text x="32" y="18.5" class="mono" font-size="11.5" fill="#B8C7D9" letter-spacing="1.4">STATUS: BUILDING</text>
+  </g>
+
+  <!-- Main identity -->
+  <text x="64" y="138" class="sans" font-size="60" font-weight="700" fill="#F1F5F9" letter-spacing="-1">AFROZ <tspan fill="#00D4FF">ANSARI</tspan></text>
+
+  <!-- Role / tagline -->
+  <text x="64" y="176" class="sans" font-size="21" font-weight="400" fill="#9FB2C6" letter-spacing="0.3">BSc IT Student  ·  Builder  ·  Python, Web &amp; AI Systems</text>
+
+  <!-- Bottom divider + metadata -->
+  <line x1="64" y1="208" x2="880" y2="208" stroke="url(#accentLine)" stroke-width="1.4"/>
+  <rect class="sweep" x="0" y="207" width="110" height="2.4" fill="#00D4FF" opacity="0.6"/>
+
+  <g transform="translate(64, 236)" class="mono" font-size="12.5" fill="#788DA3" letter-spacing="1.2">
+    <text x="0" y="0">LOC: <tspan fill="#CBD5E1">BHIWANDI, IN</tspan></text>
+    <text x="200" y="0">FOCUS: <tspan fill="#CBD5E1">NEXORA · A.U.R.A.</tspan></text>
+    <text x="458" y="0">MODE: <tspan fill="#E57A96">LEARN → BUILD → SHIP</tspan></text>
+  </g>
+</svg>
