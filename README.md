@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Afroz Ansari — @Gamex07" width="100%" />
+  <img src="./assets/header.svg" alt="Afroz Ansari — @afrozbuilds" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://gamex07.github.io/my_portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-00D4FF?style=flat-square&labelColor=0B111A" alt="Live Portfolio" /></a>
+  <a href="https://afrozbuilds.github.io/my_portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-00D4FF?style=flat-square&labelColor=0B111A" alt="Live Portfolio" /></a>
   <img src="https://img.shields.io/badge/BSc%20IT-FY%20STUDENT-B03052?style=flat-square&labelColor=0B111A" alt="FY BSc IT Student" />
   <img src="https://img.shields.io/badge/LOCATION-BHIWANDI%2C%20IN-1E2D3D?style=flat-square&labelColor=0B111A" alt="Bhiwandi, India" />
 </p>
@@ -20,7 +20,7 @@ First-year **BSc IT** student building practical software from scratch — focus
 | :--- | :--- | :--- | :--- |
 | **NEXORA** | Academic communication & coordination platform for students, CRs, and faculty (attendance, announcements, daily reports, workspaces) | `Python` · `Flask` · `SQLite` · `SQLAlchemy` | `IN DEVELOPMENT` |
 | **A.U.R.A.** | Long-term local-first personal AI assistant concept focused on safe task execution, strict permissions, and automation | `Python` · `Automation` · `AI Systems` | `R&D` |
-| [**Personal Portfolio**](https://gamex07.github.io/my_portfolio/) | Dark minimal personal portfolio showcasing projects, skills, and experiments | `HTML` · `CSS` · `JavaScript` | `LIVE` |
+| [**Personal Portfolio**](https://afrozbuilds.github.io/my_portfolio/) | Dark minimal personal portfolio showcasing projects, skills, and experiments | `HTML` · `CSS` · `JavaScript` | `LIVE` |
 
 <p align="center">
   <img src="./assets/hud-divider.svg" alt="" width="100%" />
@@ -62,9 +62,9 @@ First-year **BSc IT** student building practical software from scratch — focus
 
 ### `// PUBLIC REPOSITORIES`
 
-- [**`Gamex07/my_portfolio`**](https://github.com/Gamex07/my_portfolio) — Live portfolio deployed on GitHub Pages ([view site](https://gamex07.github.io/my_portfolio/)).
-- [**`Gamex07/Afroz-Portfolio`**](https://github.com/Gamex07/Afroz-Portfolio) — Dark futuristic HUD portfolio edition with resume view.
+- [**`afrozbuilds/my_portfolio`**](https://github.com/afrozbuilds/my_portfolio) — Live portfolio deployed on GitHub Pages ([view site](https://afrozbuilds.github.io/my_portfolio/)).
+- [**`afrozbuilds/Afroz-Portfolio`**](https://github.com/afrozbuilds/Afroz-Portfolio) — Dark futuristic HUD portfolio edition with resume view.
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Gamex07 — Ideas into reality" width="100%" />
+  <img src="./assets/footer.svg" alt="afrozbuilds — Ideas into reality" width="100%" />
 </p>
