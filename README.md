@@ -9,19 +9,7 @@
   <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATIONS-00D4FF?style=flat-square&labelColor=0B111A" alt="Open to Collaborations" />
 </p>
 
-First-year **BSc IT** student building practical software from the ground up — focused on **Python backends**, **clean dark-UI web apps**, and **local-first AI automation**. Fresh hub, real projects shipping from here.
-
-<p align="center">
-  <img src="./assets/hud-divider.svg" alt="" width="100%" />
-</p>
-
-### `// CURRENTLY BUILDING`
-
-| Project | Summary | Core Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **NEXORA** | Academic communication & coordination platform for students, CRs, and faculty — attendance, announcements, daily reports, and class workspaces | `Python` · `Flask` · `SQLite` · `SQLAlchemy` | `IN DEVELOPMENT` |
-| **A.U.R.A.** | Local-first personal AI assistant architecture built around safe task execution, strict permission gates, and automation | `Python` · `Automation` · `AI Systems` | `R&D` |
-| **Portfolio v2** | Minimal dark-HUD personal site and project showcase *(rebuilding from scratch)* | `HTML` · `CSS` · `JavaScript` | `REBUILDING` |
+First-year **BSc IT** student learning by building practical software from scratch — focused on **Python backends**, **clean dark-UI web apps**, and **local-first AI automation**. Fresh start, clean hub.
 
 <p align="center">
   <img src="./assets/hud-divider.svg" alt="" width="100%" />
@@ -60,7 +48,7 @@ First-year **BSc IT** student building practical software from the ground up —
 ```yaml
 now:
   - Deepening JavaScript, Python architecture & SQL fundamentals
-  - Shipping clean v1 releases of NEXORA and Portfolio v2
+  - Building clean, real-world tools from scratch
 
 next:
   - React Native mobile builds & production API design
